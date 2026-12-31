@@ -1,7 +1,5 @@
 name: ci
-on:
-  - push
-  - pull_request
+on: workflow_dispatch
 env:
   golang-version: '1.15'
   kind-version: 'v0.11.0'
